@@ -1,0 +1,9 @@
+{
+  "@metadata": {
+    "authors": [
+      "Tu nombre"
+    ]
+  },
+  "printsection-desc": "Adds a basic <code>&lt;printsection&gt;</code> tag to the wiki.",
+  "printsection-config-enable": "Enable the PrintSection extension."
+}

@@ -1,0 +1,30 @@
+{
+  "name": "PrintSection",
+  "version": "1.0.0",
+  "author": "[https://www.mediawiki.org/wiki/User:Sophivorus Sophivorus]",
+  "url": "https://www.mediawiki.org/wiki/Extension:PrintSection",
+  "descriptionmsg": "printsection-desc",
+  "license-name": "GPL-3.0-or-later",
+  "type": "other",
+  "manifest_version": 2,
+  "MessagesDirs": {
+    "PrintSection": [
+      "i18n"
+    ]
+  },
+  "AutoloadClasses": {
+    "PrintSection": "includes/PrintSection.php"
+  },
+  "Hooks": {
+    "SkinEditSectionLinks": [
+      "PrintSection::onSkinEditSectionLinks"
+    ]
+  },
+  "ResourceModules": {
+    "ext.printsection.styles": {
+      "scripts": [
+        "resources/ext.printsection.js"
+      ]
+    }
+  }
+}

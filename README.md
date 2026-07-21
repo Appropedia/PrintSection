@@ -1,2 +1,3 @@
 # PrintSection
-MediaWiki extension that adds a "print section" button
+
+MediaWiki extension that adds a "print section" button.
